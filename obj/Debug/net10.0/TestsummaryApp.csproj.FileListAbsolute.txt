@@ -1,0 +1,14 @@
+C:\Users\WesleyChrispimdaSilv\TestsummaryApp\obj\Debug\net10.0\TestsummaryApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WesleyChrispimdaSilv\TestsummaryApp\obj\Debug\net10.0\TestsummaryApp.AssemblyInfoInputs.cache
+C:\Users\WesleyChrispimdaSilv\TestsummaryApp\obj\Debug\net10.0\TestsummaryApp.AssemblyInfo.cs
+C:\Users\WesleyChrispimdaSilv\TestsummaryApp\obj\Debug\net10.0\TestsummaryApp.csproj.CoreCompileInputs.cache
+C:\Users\WesleyChrispimdaSilv\TestsummaryApp\bin\Debug\net10.0\TestsummaryApp.exe
+C:\Users\WesleyChrispimdaSilv\TestsummaryApp\bin\Debug\net10.0\TestsummaryApp.deps.json
+C:\Users\WesleyChrispimdaSilv\TestsummaryApp\bin\Debug\net10.0\TestsummaryApp.runtimeconfig.json
+C:\Users\WesleyChrispimdaSilv\TestsummaryApp\bin\Debug\net10.0\TestsummaryApp.dll
+C:\Users\WesleyChrispimdaSilv\TestsummaryApp\bin\Debug\net10.0\TestsummaryApp.pdb
+C:\Users\WesleyChrispimdaSilv\TestsummaryApp\obj\Debug\net10.0\TestsummaryApp.dll
+C:\Users\WesleyChrispimdaSilv\TestsummaryApp\obj\Debug\net10.0\refint\TestsummaryApp.dll
+C:\Users\WesleyChrispimdaSilv\TestsummaryApp\obj\Debug\net10.0\TestsummaryApp.pdb
+C:\Users\WesleyChrispimdaSilv\TestsummaryApp\obj\Debug\net10.0\TestsummaryApp.genruntimeconfig.cache
+C:\Users\WesleyChrispimdaSilv\TestsummaryApp\obj\Debug\net10.0\ref\TestsummaryApp.dll
